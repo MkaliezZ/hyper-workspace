@@ -6,6 +6,8 @@ Nextcloud Files/WebDAV 的 XML 解析器固定到 `fast-xml-parser@5.12.1`，DSH
 
 本机使用 Node `24.14.1` 和 npm `11.11.0` 完成干净安装、类型检查、65 项单测、依赖清单和冻结包校验。主项目、DSH 和本机向量三份 npm 锁文件的官方 registry 审计均返回 0 条告警。发布提交的完整 CI 与源码包校验值见对应的 [GitHub Release](https://github.com/MkaliezZ/hyper-workspace/releases)。
 
+首轮发布 CI 的 `ubuntu-latest` 解析到 Ubuntu 26.04，锁定的 Playwright `1.58.2` 在 Chromium 安装阶段失败。三个任务均改为 `ubuntu-24.04`，继续运行原有浏览器、来源和容器验证。[首轮 CI 日志](https://github.com/MkaliezZ/hyper-workspace/actions/runs/46968132347)。
+
 ## 当前可安装版本证据（2026-11-04）
 
 实现 `5b7d0bb8490b45d2c69939b35d8ac6173d3d599f` 的 [CI 41696471949](https://github.com/MkaliezZ/hyper-workspace/actions/runs/41696471949) 三个任务全部成功，逐份完成日志核对453项：65单元、9 Python、8解析、255数据库、9原生、78 UI、18真实来源、7容器、4 IP TLS/代理；78 UI无重试，来源18项用时13.5分钟。真实来源新增本人历史元数据与来源撤权404，容器包括043迁移及配套产品恢复。协议模型与真实供应商结果仍分别记录。 云端同版本应用/043、165文件摘要、真实历史UI和043产品隔离恢复（23条密文）通过；桌面规则包v1.3已验证，软件归档按当前文档提交生成。公司目标仍为局域网Linux，机器/IP待准备，未宣称公司上线。
