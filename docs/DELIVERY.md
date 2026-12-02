@@ -2,6 +2,17 @@
 
 首阶段沿用冻结三层定义与 DSH 默认/Hermes 必需的技术基线。软件、技术验收、公司安装与组织签收分别记录。公司已选择局域网 Linux 服务器，机器和内网 IP 仍“待准备”；云端合成试用不替代该机器。
 
+## 下载与校验
+
+从 [GitHub Releases](https://github.com/MkaliezZ/hyper-workspace/releases) 下载 `hyper-workspace-v0.1.0-source.tar.gz`、`hyper-workspace-v0.1.0-manifest.txt` 和 `SHA256SUMS`，放入同一目录后校验。
+
+```sh
+sha256sum -c SHA256SUMS
+tar -xzf hyper-workspace-v0.1.0-source.tar.gz
+```
+
+清单记录完整提交号、通过的 CI 和归档文件路径。校验通过后进入解压目录，按以下顺序安装。
+
 ## 安装顺序
 
 1. 使用交付包清单中的完整源码 revision，在 Linux amd64 准备 Docker Engine、Buildx、Compose、Node 24 及 Python 3.12+（来源 Talk 准备工具需要）；先检查已有服务和端口。当前完整镜像构建与实际容器证据见 [部署说明](DEPLOYMENT.md)，依赖及各模块许可证见 [DEPENDENCIES.md](DEPENDENCIES.md)。源码包不含预构建镜像、Node/Python 依赖或模型权重，需要联网准备这些固定输入，不是离线安装包。
@@ -18,7 +29,7 @@
 
 - 源码、SQL 迁移、Compose/代理模板、固定依赖/执行器锁、中文部署文档、回退与备份工具、开发规则及原始冻结包。
 - [执行详情](RUN-DETAILS.md)、[同名项目与精确目标](PROJECT-IDENTITY.md)、[真实云端联合记录](CLOUD-TRIAL-ACCEPTANCE.md)、[真实模型方法质量](REAL-METHODS-ACCEPTANCE.md)、[中文检索质量](SEMANTIC-QUALITY.md)。成功、失败、协议模型和真实供应商分别标注。
-- 桌面交付包使用 Git 跟踪文件归档，附源码 SHA-256 与文件清单；不含 `.env`、`.runtime`、服务器交接凭据、数据库、实际 Key 或公司资料。原桌面规则包独立保留。
+- 发布包使用 Git 跟踪文件归档，附 SHA-256 与文件清单。不含 `.env`、`.runtime`、服务器交接凭据、数据库、实际 Key 或公司资料。原桌面规则包独立保留。
 
 ## 尚待公司环境完成
 

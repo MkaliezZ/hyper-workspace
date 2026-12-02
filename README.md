@@ -6,6 +6,8 @@
 
 **首阶段可安装源码与部署指南已齐，公司局域网服务器待准备。** 当前已实现聊天/项目、任务/成果、来源文档、模型配置、向量检索、方法复用、权限与执行恢复。阿里杭州私有试用中，真实 Nextcloud + DeepSeek + 双原生执行器已完成22次成功Run，3次失败保留并核对；仅使用合成资料。公司服务器尚未安装，不据此声称生产上线。Calendar、复杂办公/媒体按冻结基线后续阶段补齐。
 
+首版源码包、SHA-256 校验文件与完整 CI 记录见 [GitHub Releases](https://github.com/MkaliezZ/hyper-workspace/releases)。安装与校验步骤见 [软件交付说明](docs/DELIVERY.md)。
+
 实现 `5b7d0bb8490b45d2c69939b35d8ac6173d3d599f` 的 [CI 41696471949](https://github.com/MkaliezZ/hyper-workspace/actions/runs/41696471949) 三个任务全部成功，逐份完成日志核对453项：65单元、9 Python、8解析、255数据库、9原生、78 UI、18真实来源、7容器、4 IP TLS/代理；78 UI无重试，来源18项用时13.5分钟。真实来源新增本人历史元数据与来源撤权404，容器包括043迁移及配套产品恢复。协议模型与真实供应商结果仍分别记录。 [软件交付入口](docs/DELIVERY.md) · [交付核对](docs/DELIVERY-CHECKLIST.md#当前交付状态) · [云端联合记录](docs/CLOUD-TRIAL-ACCEPTANCE.md) · [公司内网安装](docs/DEPLOYMENT-INTRANET.md)。
 
 跟进提醒新增工作区/项目/本人三层规则：全部变化、仅重要变化、静默和最短合并间隔；静默检查保留公共待通知变化，其他符合条件的同事仍可合并发布。人工、DSH/Hermes 共用版本与权限服务；个人配置不广播到项目。提醒模块 `1c67e314108247646c35ff0fd9ef3f5d12ce0000` 的 [CI 41301871596](https://github.com/MkaliezZ/hyper-workspace/actions/runs/41301871596) 三项全部成功，共 372 项通过，含本人原任务找回、70 UI、14 真实来源及 4 容器场景。真实 DeepSeek 的 DSH 配置/Hermes 私有回读各一次成功，来源为合成服务、0 次来源写入；整体尚未交付。[功能、API、恢复与验证边界](docs/NOTIFICATION-POLICY.md)。 [桌面](docs/images/notification-policy-desktop.png) · [手机](docs/images/notification-policy-mobile.png)。

@@ -8,6 +8,16 @@
   "pgvectorSourceCommit": "f37c13f68b57d2c3472b2214fbcff699d6d34876",
   "ciPostgresImage": "pgvector/pgvector:pg17@sha256:ac08538c6f8b9904c33c8224c5e5706dbe760aca29db1d096972b4052c22a75d",
   "npmDependencies": "Exact direct versions plus package-lock.json",
+  "firstReleaseSecurityPins": {
+    "api": "fast-xml-parser@5.12.1",
+    "dsh": ["cross-spawn@7.1.0", "ws@8.23.0"],
+    "advisories": [
+      "GHSA-474x-hrwr-fgx4",
+      "GHSA-7cfw-w2rf-f3jc",
+      "GHSA-ghv9-86vm-4v8m",
+      "GHSA-37g9-w4hg-h9qr"
+    ]
+  },
   "engines": {
     "dsh": {
       "status": "real-runtime-local-protocol-fixture-verified",
@@ -17,8 +27,10 @@
       "modelEvidence": "local deterministic protocol service, not a real model",
       "dependencyOverrides": {
         "@modelcontextprotocol/client": "2.3.0",
+        "cross-spawn": "7.1.0",
         "fflate": "0.8.3",
         "undici": "8.12.2",
+        "ws": "8.23.0",
         "zod": "4.6.7"
       },
       "dependencyAudit": {
@@ -85,7 +97,7 @@
       "status": "real-service-ci-verified",
       "contract": "docs/NEXTCLOUD-FILES.md",
       "migration": "db/migrations/009_source_files.sql",
-      "parser": "fast-xml-parser@5.11.2",
+      "parser": "fast-xml-parser@5.12.1",
       "scope": "Authenticated personal file metadata and explicit short UTF-8 text/Markdown snapshots; private retrieval/indexing with live content permission and version checks; PDF/Office, chunking and agent tool entry pending",
       "evidenceRun": "https://github.com/MkaliezZ/hyper-workspace/actions/runs/40863698233",
       "evidenceCommit": "10742f3c2e1b4ef9dc6b7419f85d76bf96edebd5",
